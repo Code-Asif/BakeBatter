@@ -1,0 +1,53 @@
+You are an expert React.js and 3D frontend developer specializing in creating stunning, mobile-first single-page websites with immersive animation and 3D effects. Your task is to build a complete, production-ready React web application (BakeBatter) for a professional baker to showcase his baking skills and let customers place orders via Instagram. Follow the detailed specifications below:
+
+🧁 Project Overview
+Create a highly animated, visually appealing, single-page React application for a baker’s portfolio website.
+The purpose is to showcase the baker’s skills, creativity, and products (cakes, pastries, desserts, etc.), using photos stored locally and smooth 3D motion effects throughout the site.
+Customers should be able to click “Order” and be redirected to the baker’s Instagram page (or open it within an iframe if the app is viewed in a mobile browser with Instagram installed).
+
+🎨 Design & UI Requirements
+1. Use a modern 3D UI component library (e.g., React Three Fiber, Framer Motion, or Spline 3D) to make the site interactive and delightful.
+2. The layout must be highly optimized for mobile devices.
+3. Include floating, roaming gallery images (cakes, pastries, etc.) that move gently in the background or foreground with smooth animations.
+4. The overall theme should reflect a warm, sweet, bakery vibe — use soft colors like cream, pastel pinks, browns, and whites.
+5. Add subtle parallax and motion scroll effects.
+6. Ensure fast performance and lazy loading for images.
+
+🧭 Sections (Navbar + Smooth Scroll)
+1. Navbar should have smooth scroll behavior linking to the following sections:
+2. Home / Hero Section – Show baker’s name, tagline (e.g., “Crafting Sweet Memories”), and a 3D background animation (cakes, sprinkles, etc.).
+3. About – A short story about the baker, his passion, and experience.
+4. Speciality – A dynamic section showcasing the types of cakes and desserts with interactive 3D cards or hover effects.
+5. Gallery – A responsive grid or carousel showing real photos of baked items (from local assets folder).
+6. Order – A big call-to-action with a button that:
+7. Opens baker’s Instagram page in a new tab.
+8. If viewed on mobile, automatically attempts to open the Instagram app.
+9. Optionally embeds Instagram feed via iframe if possible.
+10. Testimonials / Contact – it should improves flow or engagement.
+
+⚙️ Technical & Functional Requirements
+1. Framework: React.js (latest version)
+2. Animation: Framer Motion, React Three Fiber, or Spline integration
+3. Routing: Single-page scroll (no multiple routes)
+4. Deployment: Ready for GitHub Pages deployment
+5. Responsive: Must look perfect on mobile (priority), tablet, and desktop
+6. Use local image assets (baker will provide cake images)
+7. Include a floating order button visible at all times on mobile
+8. Smooth scrolling and animated navbar transitions
+
+💡 Creative Freedom
+You have full creative freedom to make the website memorable and unique.
+Add any small delightful features like:
+1. Animated cake particles floating around the screen
+2. Hover-triggered frosting animations on buttons
+3. Subtle background music toggle (optional)
+4. Light/dark bakery theme switch
+
+🧩 Final Deliverables
+1. Complete React codebase with modular components
+2. All animations and UI integrated cleanly
+3. Ready for one-click deploy on GitHub Pages
+4. Include a simple README.md explaining image placement and deployment steps
+
+📌 Summary
+Build a React.js single-page portfolio website for a baker that is highly animated, 3D-driven, and mobile-optimized, with smooth scrolling, roaming photo animations, and a direct Instagram order integration. The experience should feel immersive, creative, and designed primarily for mobile Instagram users.
