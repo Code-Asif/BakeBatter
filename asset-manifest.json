@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/BakeBatter/static/css/main.f9b336f8.css",
+    "main.js": "/BakeBatter/static/js/main.8ead88e4.js",
+    "static/js/453.e28c8589.chunk.js": "/BakeBatter/static/js/453.e28c8589.chunk.js",
+    "index.html": "/BakeBatter/index.html",
+    "main.f9b336f8.css.map": "/BakeBatter/static/css/main.f9b336f8.css.map",
+    "main.8ead88e4.js.map": "/BakeBatter/static/js/main.8ead88e4.js.map",
+    "453.e28c8589.chunk.js.map": "/BakeBatter/static/js/453.e28c8589.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.f9b336f8.css",
+    "static/js/main.8ead88e4.js"
+  ]
+}
